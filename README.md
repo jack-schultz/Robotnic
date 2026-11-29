@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=853490879753617458"><img src="https://img.shields.io/badge/%2B%20Add%20the%20bot-238636?style=flat-square" alt="Add the bot"></a>
-  <a href="http://localhost:8080/getting-started.html"><img src="https://img.shields.io/badge/Docs-3B4072?style=flat-square" alt="Docs"></a>
+  <a href="https://jackschultz.dev/Robotnic/getting-started.html"><img src="https://img.shields.io/badge/Docs-3B4072?style=flat-square" alt="Docs"></a>
   <a href="https://discord.gg/rcAREJyMV5"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord support server"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPLv3-FFBB79?style=flat-square" alt="License: AGPLv3"></a>
 </p>
