@@ -454,31 +454,27 @@ class ControlView(View):
 
     async def clear_callback(self, interaction: discord.Interaction):
         lang = self.bot.repos.guild_settings.get_language(interaction.guild.id)
-        excluded_message_ids = []
-        if interaction.message:
-            excluded_message_ids.append(interaction.message.id)
+        control_message_id = interaction.message.id if interaction.message else None
 
-        messages_to_delete = []
-        async for message in interaction.channel.history(limit=None):
-            if message.id not in excluded_message_ids:
-                messages_to_delete.append(message)
+        try:
+            def is_not_control_message(message: discord.Message) -> bool:
+                return message.id != control_message_id
 
-        if messages_to_delete:
-            try:
-                await interaction.channel.delete_messages(messages_to_delete)
-            except Exception as e:
-                logger.warning(
-                    f"Failed to bulk delete messages in temp channel {interaction.channel.id} "
-                    f"in guild '{interaction.guild.name}': {e}"
-                )
-                reply = await interaction.followup.send(
-                    t("control.clear.failed", lang, error=e), ephemeral=True, wait=True
-                )
-                await reply.delete(delay=15)
+            # purge deletes in batches of 100 (Discord's bulk delete limit) and falls back
+            # to single deletes for messages older than 14 days.
+            deleted = await interaction.channel.purge(limit=None, check=is_not_control_message)
+        except Exception as e:
+            logger.warning(
+                f"Failed to clear messages in temp channel {interaction.channel.id} "
+                f"in guild '{interaction.guild.name}': {e}"
+            )
+            reply = await interaction.followup.send(t("control.clear.failed", lang, error=e), ephemeral=True, wait=True)
+            await reply.delete(delay=15)
+            return
 
         embed = discord.Embed(
             title=t("control.clear.title", lang),
-            description=t("control.clear.description", lang, count=len(messages_to_delete)),
+            description=t("control.clear.description", lang, count=len(deleted)),
             color=discord.Color.red(),
         )
         embed.set_footer(text=t("common.disappear_seconds", lang, seconds=15))
