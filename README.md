@@ -20,9 +20,9 @@ Join a creator channel and you get a voice room. Robotnic deletes it when the la
 ## Get started
 
 Add the bot, then run `/setup` in Discord. To run your own copy, follow the
-[self-hosting guide](docs/self-hosting.md).
+[self-hosting guide](https://jackschultz.dev/Robotnic/self-hosting.html).
 
-[Docs](docs/README.md) · [Demo](https://jackschultz.dev/Robotnic/#demo) · [Live stats](https://jackschultz.dev/Robotnic/#stats)
+[Docs](https://jackschultz.dev/Robotnic/getting-started.html) · [Demo](https://jackschultz.dev/Robotnic/#demo) · [Live stats](https://jackschultz.dev/Robotnic/#stats)
 
 > [!NOTE]
 > The public bot is free to use. You need **Manage Channels** to run `/setup`.
