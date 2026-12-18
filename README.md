@@ -13,7 +13,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPLv3-FFBB79?style=flat-square" alt="License: AGPLv3"></a>
 </p>
 
-![A temporary voice channel and its control panel in Discord](https://github.com/user-attachments/assets/c20813de-2453-497d-adc2-e1d23843603d)
+![Demo of joining a creator channel, renaming and locking the room, then leaving so it is deleted](docs/assets/robotnic-demo.gif)
 
 Join a creator channel and you get a voice room. Robotnic deletes it when the last person leaves.
 
