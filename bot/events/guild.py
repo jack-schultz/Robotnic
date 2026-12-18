@@ -15,26 +15,28 @@ async def on_guild_join(bot, guild):
     lang = bot.repos.guild_settings.get_language(guild.id)
 
     # This event is triggered when the bot joins a new guild
-    for channel in guild.text_channels:
-        if channel.permissions_for(guild.me).send_messages:
-            embed = discord.Embed(
-                title=t("guild_join.title", lang, guild=guild.name),
-                description=t("guild_join.description", lang),
-                color=discord.Color.blue()
-            )
-            embed.add_field(
-                name=command_text("commands.setup", language=lang),
-                value=t("guild_join.setup", lang),
-                inline=False
-            )
-            embed.add_field(
-                name=command_text("commands.help", language=lang),
-                value=t("guild_join.help", lang),
-                inline=False
-            )
-            embed.set_footer(text=t("guild_join.footer", lang))
-            await channel.send(t("guild_join.message", lang), embed=embed, view=WelcomeView(lang))
-            break
+    welcome_channel = None
+    for channel in (guild.system_channel, *guild.text_channels):
+        if channel is not None and channel.permissions_for(guild.me).send_messages:
+            welcome_channel = channel
+    if welcome_channel is not None:
+        embed = discord.Embed(
+            title=t("guild_join.title", lang, guild=guild.name),
+            description=t("guild_join.description", lang),
+            color=discord.Color.blue()
+        )
+        embed.add_field(
+            name=command_text("commands.setup", language=lang),
+            value=t("guild_join.setup", lang),
+            inline=False
+        )
+        embed.add_field(
+            name=command_text("commands.help", language=lang),
+            value=t("guild_join.help", lang),
+            inline=False
+        )
+        embed.set_footer(text=t("guild_join.footer", lang))
+        await welcome_channel.send(t("guild_join.message", lang), embed=embed, view=WelcomeView(lang))
 
     # Create the embed with the server information
     embed = discord.Embed(
