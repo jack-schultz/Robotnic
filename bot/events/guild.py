@@ -19,6 +19,7 @@ async def on_guild_join(bot, guild):
     for channel in (guild.system_channel, *guild.text_channels):
         if channel is not None and channel.permissions_for(guild.me).send_messages:
             welcome_channel = channel
+            break
     if welcome_channel is not None:
         embed = discord.Embed(
             title=t("guild_join.title", lang, guild=guild.name),

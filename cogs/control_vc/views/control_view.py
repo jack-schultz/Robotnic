@@ -12,6 +12,7 @@ from cogs.control_vc.member_actions.views import BanUserView, DeafenUserView, Mu
 from cogs.manage_vcs.owner_role import remove_owner_role
 from cogs.manage_vcs.owner_prefix import remove_owner_prefix
 from config.i18n import t
+from config.links import INVITE_URL
 
 logger = logging.getLogger(__name__)
 
@@ -114,7 +115,7 @@ class ControlView(View):
 
     async def send_control_message(self, channel, owner_member, channel_name=None):
         embed = discord.Embed(color=discord.Color.green())
-        embed.description = t("control.foss_notice", self.lang)
+        embed.description = t("control.foss_notice", self.lang) + "\n" + t("control.invite_link", self.lang, url=INVITE_URL)
         embeds = [
             embed,
             ChannelInfoEmbed(self.bot, channel, title=channel_name),

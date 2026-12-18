@@ -1,5 +1,6 @@
 import discord
 from config.i18n import t
+from config.links import INVITE_URL
 
 
 class ButtonsView(discord.ui.View):
@@ -8,6 +9,14 @@ class ButtonsView(discord.ui.View):
         self.create_items(lang)
 
     def create_items(self, lang):
+        self.add_item(
+            discord.ui.Button(
+                label=t("general.button.invite", lang),
+                url=INVITE_URL,
+                emoji="➕",
+                style=discord.ButtonStyle.link
+            )
+        )
         self.add_item(
             discord.ui.Button(
                 label=t("general.button.kofi", lang),
