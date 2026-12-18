@@ -115,6 +115,7 @@
     "guild_join.contact_support": "聯絡支援",
 
     "general.ping": "Pong！延遲為 {latency}",
+    "general.button.invite": "新增至您的伺服器",
     "general.button.kofi": "Ko-fi",
     "general.button.support_server": "支援伺服器",
     "general.button.website": "網站",
@@ -244,6 +245,7 @@
     "creator_menu.modal.updated": "已更新！",
 
     "control.foss_notice": "這是一個 [FOSS](<https://wikipedia.org/wiki/Free_and_open-source_software>) 專案。\n您可以在[這裡](<https://github.com/jack-schultz/Robotnic>)貢獻或在[這裡](<https://ko-fi.com/jackschultzdev>)支持開發者。",
+    "control.invite_link": "[將 Robotnic 新增至您的伺服器](<{url}>)",
     "control.owner_mention": "{mention}，這是*你的*語音頻道。請使用上方的訊息來控制它。",
     "control.no_options": "無可用選項",
     "control.not_connected": "{mention}，你尚未連線至此語音頻道！",

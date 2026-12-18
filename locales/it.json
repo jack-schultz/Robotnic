@@ -116,6 +116,7 @@
     "guild_join.contact_support": "Contatta l'assistenza",
 
     "general.ping": "Pong! La latenza è di {latency}",
+    "general.button.invite": "Aggiungi al tuo server",
     "general.button.kofi": "Ko-fi",
     "general.button.support_server": "Server di supporto",
     "general.button.website": "Sito web",
@@ -245,6 +246,7 @@
     "creator_menu.modal.updated": "Aggiornato!",
 
     "control.foss_notice": "Questo è un progetto [FOSS](<https://wikipedia.org/wiki/Free_and_open-source_software>) (software libero e open source). Puoi contribuire al progetto [qui](<https://github.com/jack-schultz/Robotnic>) oppure sostenere lo sviluppatore [qui](<https://ko-fi.com/jackschultzdev>).",
+    "control.invite_link": "[Aggiungi Robotnic al tuo server](<{url}>)",
     "control.owner_mention": "{mention}, questo è il *tuo* canale vocale. Utilizza il messaggio qui sopra per gestirlo.",
     "control.no_options": "Nessuna opzione disponibile",
     "control.not_connected": "Non sei connesso a questo canale vocale {mention}!",
