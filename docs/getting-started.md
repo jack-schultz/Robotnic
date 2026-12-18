@@ -8,7 +8,7 @@ Robotnic makes a temporary voice room when someone joins a creator channel. The 
 2. Run `/setup` and click **Make new Creator**. You’ll need **Manage Channels**.
 3. Join the creator channel. Robotnic moves you into the new room and posts the [controls](channel-controls.md) in its chat.
 
-After you add the bot, it posts setup and support links in the first text channel it can use.
+After you add the bot, it posts a welcome message in your server’s system channel, or the first text channel it can use. You can click **Set up voice channels** there instead of running the command.
 
 [Try the controls in your browser](https://jackschultz.dev/Robotnic/#demo).
 

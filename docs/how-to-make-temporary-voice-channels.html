@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to make temporary voice channels | Robotnic</title>
+    <meta name="description" content="Make Discord voice channels that appear when someone needs one and are deleted when empty. Set up names, limits and private rooms with Robotnic.">
+    <link rel="canonical" href="https://jackschultz.dev/Robotnic/how-to-make-temporary-voice-channels.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-rounded.png">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="How to make temporary voice channels | Robotnic">
+    <meta property="og:description" content="Make Discord voice channels that appear when someone needs one and are deleted when empty. Set up names, limits and private rooms with Robotnic.">
+    <meta property="og:url" content="https://jackschultz.dev/Robotnic/how-to-make-temporary-voice-channels.html">
+    <meta property="og:image" content="https://jackschultz.dev/Robotnic/assets/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Robotnic: temporary voice channels that clean themselves up.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#1e1f22">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="scss/main.css">
+    <link rel="stylesheet" href="guide.css">
+</head>
+<body class="docs-page">
+<a class="docs-skip" href="#content">Skip to content</a>
+<header class="site-nav">
+    <nav class="site-nav__inner" aria-label="Primary">
+        <a class="site-nav__brand" href="index.html">Robotnic</a>
+        <ul class="site-nav__links">
+            <li><a class="active" href="getting-started.html" target="_blank" rel="noopener noreferrer">Docs</a></li>
+            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="docs-layout">
+    <nav class="docs-nav" aria-label="Documentation">
+        <div class="docs-nav__groups">
+            <div>
+                <p>Using Robotnic</p>
+                <ul>
+                    <li><a href="getting-started.html">Getting started</a></li>
+                    <li><a href="channel-controls.html">Channel controls</a></li>
+                    <li><a href="server-settings.html">Server settings</a></li>
+                    <li><a href="commands.html">Commands</a></li>
+                </ul>
+            </div>
+            <div>
+                <p>Guides</p>
+                <ul>
+                    <li><a href="join-to-create-discord-bot.html">Join to create bot</a></li>
+                    <li>
+                        <a href="how-to-make-temporary-voice-channels.html" aria-current="page">Make temporary channels</a>
+                        <ul class="docs-nav__sections">
+                            <li><a href="#before-you-start">Before you start</a></li>
+                            <li><a href="#steps">First channel</a></li>
+                            <li><a href="#names-and-limits">Names and limits</a></li>
+                            <li><a href="#private-rooms">Private rooms</a></li>
+                            <li><a href="#problems">Common problems</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="free-voicemaster-alternative.html">VoiceMaster alternative</a></li>
+                </ul>
+            </div>
+            <div>
+                <p>Self-hosting</p>
+                <ul>
+                    <li><a href="self-hosting.html">Installation</a></li>
+                    <li><a href="host-configuration.html">Host configuration</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main id="content" tabindex="-1">
+        <article class="docs-article">
+            <h1>How to make temporary voice channels</h1>
+            <p>A temporary voice channel appears when someone needs it and is deleted when everyone leaves. This guide uses Robotnic, a free bot that does both for you.</p>
+            <h2 id="before-you-start">Before you start</h2>
+            <p>You need <strong>Manage Server</strong> to add a bot to a Discord server, and <strong>Manage Channels</strong> to set up Robotnic.</p>
+            <h2 id="steps">Make your first temporary channel</h2>
+            <ol>
+            <li><a href="https://discord.com/oauth2/authorize?client_id=853490879753617458">Add Robotnic</a> to your server.</li>
+            <li>Run <code>/setup</code>, or click <strong>Set up voice channels</strong> in the bot’s welcome message.</li>
+            <li>Click <strong>Make new Creator</strong>. Robotnic adds a voice channel called <strong>➕ Create Channel</strong>.</li>
+            <li>Join that channel. Robotnic makes a room and moves you into it.</li>
+            <li>Leave the room. Robotnic deletes it.</li>
+            </ol>
+            <p>You can rename the creator channel or move it to another category like any other channel.</p>
+            <h2 id="names-and-limits">Set names and limits</h2>
+            <p>Run <code>/setup</code> again and pick your creator channel from the dropdown. You can change:</p>
+            <ul>
+            <li><strong>The name of new rooms.</strong> <code>{user}</code> is the owner’s name, <code>{activity}</code> is the game being played and <code>{count}</code> is the room’s number.</li>
+            <li><strong>The user limit,</strong> from 1 to 99. Use <code>0</code> for no limit.</li>
+            <li><strong>The category</strong> new rooms go in.</li>
+            <li><strong>The permissions</strong> new rooms copy, from the creator channel or the category.</li>
+            </ul>
+            <p>The <a href="getting-started.html#creator-settings">creator settings</a> page explains each one.</p>
+            <h2 id="private-rooms">Make a room private</h2>
+            <p>Use the control panel in the room’s chat. <strong>Lock</strong> stops people joining, and <strong>Hide</strong> stops them seeing the room too. Use <strong>Allow</strong> to let in a specific member or role.</p>
+            <p>Lock and Hide affect <code>@everyone</code> unless you pick another role in <code>/setup</code>. See all the <a href="channel-controls.html">channel controls</a>.</p>
+            <h2 id="problems">Fix common problems</h2>
+            <h3 id="no-room">Joining doesn’t make a room</h3>
+            <p>Robotnic is probably missing a permission. It lists what’s missing in the creator channel’s chat, or by DM if it can’t post there. Check the category as well, since its permissions can override the bot’s role.</p>
+            <h3 id="name-delay">The room name is slow to change</h3>
+            <p>Discord limits how often a channel can be renamed. Robotnic queues the change and applies it when it can.</p>
+            <h3 id="old-creator">A deleted creator channel is still listed</h3>
+            <p>Run <code>/setup</code> again. Robotnic removes creator channels that no longer exist.</p>
+            <p>Still stuck? Ask in the <a href="https://discord.gg/rcAREJyMV5">support server</a>.</p>
+        </article>
+    </main>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <div class="site-footer__links">
+            <a href="index.html">Robotnic</a>
+            <a href="https://ko-fi.com/jackschultzdev/">Donate</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="tos.html">Terms of Service</a>
+        </div>
+        <p class="site-footer__note">Developed by <a class="quiet-link" href="https://jackschultz.dev/">Jack Schultz</a>.</p>
+    </div>
+</footer>
+</body>
+</html>

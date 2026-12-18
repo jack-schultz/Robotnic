@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join to create Discord bot | Robotnic</title>
+    <meta name="description" content="Robotnic is a free join to create bot for Discord. Members join one channel, get their own voice room, and it’s deleted when everyone leaves.">
+    <link rel="canonical" href="https://jackschultz.dev/Robotnic/join-to-create-discord-bot.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-rounded.png">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Join to create Discord bot | Robotnic">
+    <meta property="og:description" content="Robotnic is a free join to create bot for Discord. Members join one channel, get their own voice room, and it’s deleted when everyone leaves.">
+    <meta property="og:url" content="https://jackschultz.dev/Robotnic/join-to-create-discord-bot.html">
+    <meta property="og:image" content="https://jackschultz.dev/Robotnic/assets/social-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Robotnic: temporary voice channels that clean themselves up.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#1e1f22">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="scss/main.css">
+    <link rel="stylesheet" href="guide.css">
+</head>
+<body class="docs-page">
+<a class="docs-skip" href="#content">Skip to content</a>
+<header class="site-nav">
+    <nav class="site-nav__inner" aria-label="Primary">
+        <a class="site-nav__brand" href="index.html">Robotnic</a>
+        <ul class="site-nav__links">
+            <li><a class="active" href="getting-started.html" target="_blank" rel="noopener noreferrer">Docs</a></li>
+            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="docs-layout">
+    <nav class="docs-nav" aria-label="Documentation">
+        <div class="docs-nav__groups">
+            <div>
+                <p>Using Robotnic</p>
+                <ul>
+                    <li><a href="getting-started.html">Getting started</a></li>
+                    <li><a href="channel-controls.html">Channel controls</a></li>
+                    <li><a href="server-settings.html">Server settings</a></li>
+                    <li><a href="commands.html">Commands</a></li>
+                </ul>
+            </div>
+            <div>
+                <p>Guides</p>
+                <ul>
+                    <li>
+                        <a href="join-to-create-discord-bot.html" aria-current="page">Join to create bot</a>
+                        <ul class="docs-nav__sections">
+                            <li><a href="#how-it-works">How it works</a></li>
+                            <li><a href="#set-it-up">Set it up</a></li>
+                            <li><a href="#owner-controls">Owner controls</a></li>
+                            <li><a href="#examples">Example setups</a></li>
+                            <li><a href="#cost">What it costs</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="how-to-make-temporary-voice-channels.html">Make temporary channels</a></li>
+                    <li><a href="free-voicemaster-alternative.html">VoiceMaster alternative</a></li>
+                </ul>
+            </div>
+            <div>
+                <p>Self-hosting</p>
+                <ul>
+                    <li><a href="self-hosting.html">Installation</a></li>
+                    <li><a href="host-configuration.html">Host configuration</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main id="content" tabindex="-1">
+        <article class="docs-article">
+            <h1>Join to create Discord bot</h1>
+            <p>Robotnic is a free, open-source join to create bot. Members join one voice channel and get a room of their own. When the last person leaves, Robotnic deletes it.</p>
+            <p><a href="https://discord.com/oauth2/authorize?client_id=853490879753617458">Add Robotnic to your server</a> or <a href="index.html#demo">try it in your browser</a>.</p>
+            <h2 id="how-it-works">How join to create works</h2>
+            <p>You set up one voice channel that stays in your channel list. Robotnic calls it a creator channel. When someone joins it:</p>
+            <ol>
+            <li>Robotnic makes a new voice channel and moves them into it.</li>
+            <li>They become the owner and get a control panel in the room’s chat.</li>
+            <li>Friends join the room like any other voice channel.</li>
+            <li>Robotnic deletes the room once it’s empty.</li>
+            </ol>
+            <p>You only see rooms that are in use, so there’s no need to keep a row of empty voice channels.</p>
+            <h2 id="set-it-up">Set it up</h2>
+            <ol>
+            <li><a href="https://discord.com/oauth2/authorize?client_id=853490879753617458">Add Robotnic</a> to your server.</li>
+            <li>Run <code>/setup</code> and click <strong>Make new Creator</strong>. You’ll need <strong>Manage Channels</strong>.</li>
+            <li>Join the new creator channel to get your first room.</li>
+            </ol>
+            <p>The <a href="how-to-make-temporary-voice-channels.html">step-by-step guide</a> covers names, limits and common problems.</p>
+            <h2 id="owner-controls">What room owners can do</h2>
+            <ul>
+            <li>Rename the room or change its user limit</li>
+            <li>Lock it so others can’t join, or hide it so they can’t see it</li>
+            <li>Ban or allow a member or role</li>
+            <li>Mute or deafen someone in the room</li>
+            <li>Clear the chat, delete the room or give it to someone else</li>
+            </ul>
+            <p>You can <a href="server-settings.html#control-panel">turn off any control</a> you don’t want owners to have.</p>
+            <h2 id="examples">Example setups</h2>
+            <p>You can have as many creator channels as you like, each with its own settings.</p>
+            <table>
+            <thead>
+            <tr>
+            <th scope="col">Use</th>
+            <th scope="col">Name template</th>
+            <th scope="col">User limit</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+            <td>Gaming</td>
+            <td><code>{activity} Lobby</code></td>
+            <td>5</td>
+            </tr>
+            <tr>
+            <td>Study groups</td>
+            <td><code>Study with {user}</code></td>
+            <td>4</td>
+            </tr>
+            <tr>
+            <td>Hanging out</td>
+            <td><code>{user}'s Room</code></td>
+            <td>No limit</td>
+            </tr>
+            <tr>
+            <td>One-to-one chats</td>
+            <td><code>Private #{count}</code></td>
+            <td>2</td>
+            </tr>
+            </tbody>
+            </table>
+            <p><code>{activity}</code> shows the games people in the room are playing, and the name updates as they change. See <a href="getting-started.html#name-templates">name templates</a>.</p>
+            <h2 id="cost">What it costs</h2>
+            <p>Nothing. The public bot has no paid tier. The code is <a href="https://github.com/jack-schultz/Robotnic">on GitHub</a>, and you can <a href="self-hosting.html">host it yourself</a>.</p>
+        </article>
+    </main>
+</div>
+
+<footer class="site-footer">
+    <div class="site-footer__inner">
+        <div class="site-footer__links">
+            <a href="index.html">Robotnic</a>
+            <a href="https://ko-fi.com/jackschultzdev/">Donate</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="tos.html">Terms of Service</a>
+        </div>
+        <p class="site-footer__note">Developed by <a class="quiet-link" href="https://jackschultz.dev/">Jack Schultz</a>.</p>
+    </div>
+</footer>
+</body>
+</html>
