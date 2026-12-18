@@ -1,4 +1,5 @@
 import discord
+from cogs.creator_menu.setup import WelcomeView
 from config.i18n import t, command_text
 
 
@@ -32,14 +33,7 @@ async def on_guild_join(bot, guild):
                 inline=False
             )
             embed.set_footer(text=t("guild_join.footer", lang))
-            view = discord.ui.View()
-            view.add_item(discord.ui.Button(style=discord.ButtonStyle.url,
-                                            label=t("guild_join.contact_support", lang),
-                                            url=f"https://discord.gg/rcAREJyMV5"))
-            # view.add_item(discord.ui.Button(style=discord.ButtonStyle.url,
-            #                                 label="Visit Website",
-            #                                 url=f"link"))
-            await channel.send(t("guild_join.message", lang), embed=embed, view=view)
+            await channel.send(t("guild_join.message", lang), embed=embed, view=WelcomeView(lang))
             break
 
     # Create the embed with the server information

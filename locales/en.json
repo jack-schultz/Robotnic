@@ -111,6 +111,7 @@
     "guild_join.setup": "Allows an admin to setup a channel creator (or channel hub) which dynamically creates voice channels when users join them.",
     "guild_join.help": "Lists all the commands available to you and what they do.",
     "guild_join.footer": "Need more help? Reach out to support below!",
+    "guild_join.open_setup": "Set up voice channels",
     "guild_join.contact_support": "Contact Support",
 
     "general.ping": "Pong! Latency is {latency}",

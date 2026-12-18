@@ -9,13 +9,13 @@ logger = logging.getLogger(__name__)
 
 
 class CreateView(View):
-    def __init__(self, ctx, bot):
+    def __init__(self, author, guild, bot):
         super().__init__()
         self.bot = bot
         self.message = None
-        self.author = ctx.author
-        self.guild = ctx.guild
-        self.lang = bot.repos.guild_settings.get_language(ctx.guild.id)
+        self.author = author
+        self.guild = guild
+        self.lang = bot.repos.guild_settings.get_language(guild.id)
         self.page = 0  # 0-based, clamped to the valid range on every render
 
     def render(self):

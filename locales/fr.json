@@ -111,6 +111,7 @@
     "guild_join.setup": "Permet à un administrateur de configurer un Créateur de Salons (ou un hub de salons) qui crée automatiquement des salons vocaux lorsque des utilisateurs le rejoignent.",
     "guild_join.help": "Affiche toutes les commandes disponibles et leur utilité.",
     "guild_join.footer": "Besoin d’aide supplémentaire ? Contactez le support ci-dessous !",
+    "guild_join.open_setup": "Configurer les salons vocaux",
     "guild_join.contact_support": "Contacter le support",
 
     "general.ping": "Pong ! La latence est de {latency}",

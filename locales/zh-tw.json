@@ -111,6 +111,7 @@
     "guild_join.setup": "允許管理員設定頻道建立者（或頻道樞紐），當用戶加入時會動態建立語音頻道。",
     "guild_join.help": "列出您可用的所有指令及其功能。",
     "guild_join.footer": "需要更多協助？請透過下方的支援管道聯繫我們！",
+    "guild_join.open_setup": "設定語音頻道",
     "guild_join.contact_support": "聯絡支援",
 
     "general.ping": "Pong！延遲為 {latency}",

@@ -112,6 +112,7 @@
     "guild_join.setup": "Consente a un amministratore di configurare un canale creatore che genera automaticamente canali vocali quando gli utenti vi accedono.",
     "guild_join.help": "Mostra tutti i comandi disponibili e le relative funzioni.",
     "guild_join.footer": "Hai bisogno di ulteriore aiuto? Contatta l'assistenza qui sotto!",
+    "guild_join.open_setup": "Configura i canali vocali",
     "guild_join.contact_support": "Contatta l'assistenza",
 
     "general.ping": "Pong! La latenza è di {latency}",

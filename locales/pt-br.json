@@ -111,6 +111,7 @@
     "guild_join.setup": "Permite que um administrador configure um criador de canais (ou central de canais) que cria canais de voz dinamicamente quando os usuários entram neles.",
     "guild_join.help": "Lista todos os comandos disponíveis para você e o que eles fazem.",
     "guild_join.footer": "Precisa de mais ajuda? Fale com o suporte abaixo!",
+    "guild_join.open_setup": "Configurar canais de voz",
     "guild_join.contact_support": "Falar com o suporte",
 
     "general.ping": "Pong! A latência é {latency}",
