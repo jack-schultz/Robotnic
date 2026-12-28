@@ -406,8 +406,7 @@
         ]);
         return el("div", { class: "flex gap-2 px-1" }, [
             el("div", {
-                class: "w-8 h-8 rounded-full bg-[#5865f2] text-white text-xs font-semibold flex items-center justify-center shrink-0",
-                text: "R",
+                class: "bot-avatar w-8 h-8 rounded-full shrink-0",
                 "aria-hidden": "true",
             }),
             el("div", { class: "min-w-0 flex-1" }, [

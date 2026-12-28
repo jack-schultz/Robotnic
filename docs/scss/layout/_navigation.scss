@@ -1,70 +1,55 @@
-.site-nav {
-  background-color: $nav-bg-color;
-  border-bottom: 1px solid $border-subtle;
-  padding: 0 20px;
+.site-nav__inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  font: 500 15px/1.3 $sans;
+}
 
-  &__inner {
-    max-width: 960px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    min-height: 64px;
-  }
+.site-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  letter-spacing: -.01em;
+  color: $ink;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
 
-  &__brand {
-    color: #ffffff;
+.site-nav__links {
+  display: flex;
+  gap: 22px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+
+  a {
+    display: block;
+    padding: 8px 0;
+    color: $soft;
     text-decoration: none;
-    font-weight: 700;
-    font-size: 1.15rem;
-    letter-spacing: -0.02em;
-    white-space: nowrap;
 
-    &:hover {
-      color: $primary-hover;
-    }
-  }
-
-  &__links {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px 20px;
-    justify-content: flex-end;
-
-    a {
-      color: $nav-link-color;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      padding: 6px 0;
-      border-bottom: 2px solid transparent;
-      transition: color 0.15s ease, border-color 0.15s ease;
-
-      &:hover {
-        color: $nav-link-hover-color;
-      }
-
-      &.active {
-        color: $nav-link-active-color;
-        border-bottom-color: $primary-color;
-      }
-    }
+    &:hover,
+    &[aria-current] { color: $ink; }
   }
 }
 
-@media (max-width: 600px) {
+.site-nav__face { width: 36px; height: 36px; border-radius: 50%; }
+
+@media (max-width: 640px) {
   .site-nav__inner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 14px 0;
-    min-height: auto;
+    flex-wrap: wrap;
+    gap: 8px 20px;
   }
 
   .site-nav__links {
-    justify-content: flex-start;
+    order: 3;
+    width: 100%;
+    margin: 0;
   }
+
+  .site-nav .btn { margin-left: auto; }
 }

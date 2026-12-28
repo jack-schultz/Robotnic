@@ -1,44 +1,51 @@
 .site-footer {
-  background-color: $footer-bg-color;
-  border-top: 1px solid $border-subtle;
-  padding: 28px 20px;
   margin-top: auto;
+  padding-top: 72px;
+  color: $soft;
+  font: 500 14px/1.5 $sans;
 
-  &__inner {
-    max-width: 960px;
-    margin: 0 auto;
-    text-align: center;
-  }
+  a {
+    color: inherit;
+    text-decoration: none;
 
-  &__brand {
-    margin: 0 0 12px;
-    color: #ffffff;
-    font-weight: 700;
-    font-size: 1rem;
-  }
-
-  &__links {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px 20px;
-    margin-bottom: 12px;
-
-    a {
-      color: $footer-link-color;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-
-      &:hover {
-        color: $footer-link-hover-color;
-      }
+    &:hover {
+      color: $ink;
+      text-decoration: underline;
+      text-decoration-color: $orange;
+      text-underline-offset: 4px;
     }
   }
+}
 
-  &__note {
-    margin: 0;
-    font-size: 0.8rem;
-    color: #949ba4;
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 40px;
+  padding-bottom: 48px;
+
+  // The rule spans the text column, inside the gutters.
+  &::before {
+    content: "";
+    flex: 0 0 100%;
+    height: 1px;
+    margin-bottom: 8px;
+    background: $line;
+  }
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+.site-footer__note {
+  margin: 0;
+
+  a {
+    text-decoration: underline;
+    text-decoration-color: $line;
+    text-underline-offset: 4px;
   }
 }

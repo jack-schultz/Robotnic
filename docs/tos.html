@@ -19,26 +19,28 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Robotnic – Terms of Service">
     <meta name="twitter:description" content="Understand your responsibilities and our limitations when using Robotnic.">
+    <meta name="theme-color" content="#f5f1e8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400..700&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="scss/main.css">
 </head>
 <body>
-<nav class="site-nav">
-    <div class="site-nav__inner">
-        <a href="index.html" class="site-nav__brand">Robotnic</a>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-nav">
+    <nav class="site-nav__inner wrap" aria-label="Primary">
+        <a class="site-nav__brand" href="index.html"><img class="site-nav__face" src="assets/robotnic-avatar.png" alt="" width="36" height="36">Robotnic</a>
         <ul class="site-nav__links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="https://ko-fi.com/jackschultzdev/" target="_blank">Donate</a></li>
-            <li><a href="https://jackschultz.dev/contact.html" target="_blank">Contact</a></li>
-            <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank">GitHub</a></li>
+            <li><a href="getting-started.html">Docs</a></li>
+            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Support</a></li>
+            <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         </ul>
-    </div>
-</nav>
+        <a class="btn btn--small" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer">Add the bot</a>
+    </nav>
+</header>
 
-<main>
-    <article class="legal">
+<main id="content" class="wrap" tabindex="-1">
+    <article class="legal prose">
     <h1>Terms of Service</h1>
     <p class="legal__meta">Last updated: 25 September 2024</p>
 
@@ -93,18 +95,16 @@
 </main>
 
 <footer class="site-footer">
-    <div class="site-footer__inner">
-        <p class="site-footer__brand">Robotnic</p>
-        <div class="site-footer__links">
-            <a href="https://ko-fi.com/jackschultzdev/" target="_blank">Donate</a>
-            <a href="https://jackschultz.dev/contact.html">Contact Developer</a>
-            <a href="https://github.com/jack-schultz/Robotnic">GitHub</a>
-        </div>
+    <div class="site-footer__inner wrap">
         <div class="site-footer__links">
             <a href="getting-started.html">Docs</a>
+            <a href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Donate</a>
+            <a href="https://jackschultz.dev/contact.html">Contact Developer</a>
+            <a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="privacy.html">Privacy Policy</a>
             <a href="tos.html">Terms of Service</a>
         </div>
+        <p class="site-footer__note">Developed by <a href="https://jackschultz.dev/">Jack Schultz</a>. <a href="https://jackschultz.dev/projects.html">Other projects</a>.</p>
     </div>
 </footer>
 </body>

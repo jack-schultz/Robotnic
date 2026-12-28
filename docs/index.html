@@ -20,56 +20,53 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Robotnic – Dynamic Voice Channels Discord Bot">
     <meta name="twitter:description" content="Free temporary voice channels for Discord. Open source and self-hostable.">
+    <meta name="theme-color" content="#f5f1e8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400..700&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="scss/main.css">
 </head>
-<body class="bg-[#1e1f22] text-[#dbdee1] antialiased min-h-screen flex flex-col">
-<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="absolute h-0 w-0 overflow-hidden" focusable="false">
-    <symbol id="icon-add" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5a1 1 0 0 1 1 1v5h5a1 1 0 1 1 0 2h-5v5a1 1 0 1 1-2 0v-5H6a1 1 0 1 1 0-2h5V6a1 1 0 0 1 1-1z"/></symbol>
-    <symbol id="icon-support" viewBox="0 0 24 24"><path fill="currentColor" d="M19.27 5.33C17.94 4.71 16.5 4.26 15 4a.1.1 0 0 0-.1.05c-.18.33-.39.76-.53 1.09a16.1 16.1 0 0 0-4.74 0c-.14-.34-.35-.76-.54-1.09a.1.1 0 0 0-.1-.05c-1.5.26-2.93.71-4.27 1.33a.09.09 0 0 0-.04.03C2.24 9.12 1.5 12.8 1.87 16.44c0 .02.01.04.03.05 1.8 1.32 3.53 2.12 5.24 2.65.04 0 .07-.01.09-.04.4-.55.76-1.13 1.07-1.74.02-.04 0-.08-.04-.09-.57-.22-1.11-.48-1.64-.78-.04-.02-.04-.08-.01-.11.11-.08.22-.17.33-.25.02-.02.05-.02.07-.01 3.44 1.57 7.15 1.57 10.55 0 .02-.01.05-.01.07.01.11.09.22.17.33.26.03.03.03.09-.01.11-.52.31-1.07.56-1.64.78-.04.01-.05.06-.04.09.32.61.68 1.19 1.07 1.74.02.03.06.04.09.04 1.72-.53 3.45-1.33 5.25-2.65.02-.01.03-.03.03-.05.44-4.28-.73-7.93-3.1-11.18a.06.06 0 0 0-.03-.03zM8.52 14.91c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.84 2.12-1.89 2.12zm6.97 0c-1.03 0-1.89-.95-1.89-2.12s.84-2.12 1.89-2.12c1.06 0 1.9.96 1.89 2.12 0 1.17-.83 2.12-1.89 2.12z"/></symbol>
-    <symbol id="icon-tip" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></symbol>
-    <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.7.11 2.5.34 1.9-1.29 2.74-1.02 2.74-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-    <symbol id="icon-commands" viewBox="0 0 24 24"><path fill="currentColor" d="M4 6.5A1.5 1.5 0 0 1 5.5 5h1A1.5 1.5 0 0 1 8 6.5v1A1.5 1.5 0 0 1 6.5 9h-1A1.5 1.5 0 0 1 4 7.5v-1zm0 5A1.5 1.5 0 0 1 5.5 10h1A1.5 1.5 0 0 1 8 11.5v1A1.5 1.5 0 0 1 6.5 14h-1A1.5 1.5 0 0 1 4 12.5v-1zm0 5A1.5 1.5 0 0 1 5.5 15h1A1.5 1.5 0 0 1 8 16.5v1A1.5 1.5 0 0 1 6.5 19h-1A1.5 1.5 0 0 1 4 17.5v-1zM10 6h10v2H10V6zm0 5h10v2H10v-2zm0 5h10v2H10v-2z"/></symbol>
-    <symbol id="icon-contribute" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3a3 3 0 1 0 1 5.83V15a3 3 0 1 0 2 0v-2.17A3 3 0 0 0 9 10h6a1 1 0 0 1 1 1v.17a3 3 0 1 0 2 0V11a3 3 0 0 0-3-3H9a1 1 0 0 1-1-1V8.83A3 3 0 0 0 6 3z"/></symbol>
-</svg>
-<header class="sticky top-0 z-40 bg-[#111214] border-b border-white/10">
-    <nav class="max-w-6xl mx-auto px-5 py-3 sm:h-16 sm:py-0 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3" aria-label="Primary">
-        <a href="index.html" class="text-white font-bold tracking-tight text-lg">Robotnic</a>
-        <ul class="flex w-full min-w-0 flex-wrap gap-2 sm:w-auto">
-            <li><a class="nav-btn nav-btn--add" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-add"/></svg>Add the bot</a></li>
-            <li><a class="nav-btn nav-btn--commands" href="getting-started.html"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-commands"/></svg>Docs</a></li>
-            <li><a class="nav-btn nav-btn--support" href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-support"/></svg>Support Server</a></li>
-            <li><a class="nav-btn nav-btn--tip" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-tip"/></svg>Tip the Developer</a></li>
-            <li><a class="nav-btn nav-btn--code" href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-github"/></svg>GitHub</a></li>
+<body class="home">
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-nav">
+    <nav class="site-nav__inner wrap" aria-label="Primary">
+        <a class="site-nav__brand" href="index.html"><img class="site-nav__face" src="assets/robotnic-avatar.png" alt="" width="36" height="36">Robotnic</a>
+        <ul class="site-nav__links">
+            <li><a href="getting-started.html">Docs</a></li>
+            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Support</a></li>
+            <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         </ul>
+        <a class="btn btn--small" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer">Add the bot</a>
     </nav>
 </header>
 
-<main class="flex-1">
-    <div class="max-w-6xl mx-auto px-5 py-8 sm:py-12 flex flex-col gap-7">
-    <section class="rounded-2xl border border-white/10 p-6 sm:p-9 shadow-[0_16px_40px_rgba(0,0,0,0.45)] bg-[linear-gradient(135deg,#3c45a5_0%,#5865f2_45%,#2b2d84_100%)]">
-        <p class="text-xs font-semibold uppercase tracking-widest text-white/80 mb-3">Open-source Discord bot</p>
-        <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white max-w-3xl">Temporary voice channels that clean themselves up.</h1>
-        <p class="mt-4 text-base sm:text-lg text-white/90 max-w-2xl">Join a creator channel and Robotnic makes a voice channel for you, posts a control panel in the chat, and deletes the channel when it empties.</p>
-        <div class="mt-6 flex flex-wrap gap-2">
-            <a class="nav-btn nav-btn--large nav-btn--add" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-add"/></svg>Add the bot</a>
-            <a class="nav-btn nav-btn--large nav-btn--commands" href="getting-started.html"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-commands"/></svg>Read the docs</a>
-            <a class="nav-btn nav-btn--large nav-btn--support" href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-support"/></svg>Join the support server</a>
-            <a class="nav-btn nav-btn--large nav-btn--tip" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-tip"/></svg>Tip the developer</a>
-            <a class="nav-btn nav-btn--large nav-btn--star" href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-github"/></svg>Star the repo</a>
-            <a class="nav-btn nav-btn--large nav-btn--contribute" href="https://github.com/jack-schultz/Robotnic/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-contribute"/></svg>Contribute</a>
+<main id="content" class="wrap" tabindex="-1">
+    <section class="hero">
+        <div>
+            <p class="lbl">Open-source Discord bot</p>
+            <h1 class="hero__title">Temporary voice channels that <span class="hero__accent">clean themselves up.</span></h1>
+            <p class="hero__intro">Join a creator channel and Robotnic makes a voice channel for you, posts a control panel in the chat, and deletes the channel when it empties.</p>
+            <div class="btn-row">
+                <a class="btn" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer">Add the bot</a>
+                <a class="btn btn--quiet" href="getting-started.html">Read the docs</a>
+                <a class="btn btn--quiet" href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Join the support server</a>
+                <a class="btn btn--quiet" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Tip the developer</a>
+            </div>
         </div>
+        <dl class="hero__facts" id="hero-facts">
+            <div><dt>Servers</dt><dd data-live="guilds">--</dd></div>
+            <div><dt>Users</dt><dd data-live="users">--</dd></div>
+            <div><dt>Connected users</dt><dd data-live="connected_users">--</dd></div>
+        </dl>
     </section>
 
-    <section id="demo" class="rounded-2xl border border-white/10 bg-[#2b2d31] shadow-[0_8px_24px_rgba(0,0,0,0.4)] p-6 sm:p-8">
-        <h2 class="text-2xl font-semibold text-white">Try the control panel</h2>
-        <p class="mt-2 text-[#b5bac1]">This panel simulates how the bot works in Discord. Click a creator channel to make a room and join it.</p>
-        <noscript><p class="mt-3 text-sm text-[#faa61a]">The interactive demo needs JavaScript.</p></noscript>
+    <section id="demo" class="panel">
+        <h2 class="section-title">Try the control panel</h2>
+        <p class="section-intro">This panel simulates how the bot works in Discord. Click a creator channel to make a room and join it.</p>
+        <noscript><p class="demo-note">The interactive demo needs JavaScript.</p></noscript>
 
-        <div class="mt-5 flex flex-col lg:flex-row lg:items-stretch gap-4">
+        <div class="demo-app flex flex-col lg:flex-row lg:items-stretch gap-4">
         <div id="mock-row" data-open="true" class="flex flex-col md:flex-row md:items-stretch gap-2 min-w-0 flex-1">
         <div id="creator-bubbles" class="relative hidden md:block shrink-0" aria-label="Creator channel settings">
             <div class="creator-bubble" data-creator="hangout" role="note" aria-label="Hangout">
@@ -138,7 +135,7 @@
                         </div>
                         <div id="view-room" class="is-hidden">
                             <div class="flex gap-3 max-w-3xl">
-                                <div class="w-10 h-10 rounded-full bg-[#5865f2] text-white font-semibold flex items-center justify-center shrink-0" aria-hidden="true">R</div>
+                                <div class="bot-avatar w-10 h-10 rounded-full shrink-0" aria-hidden="true"></div>
                                 <div class="min-w-0">
                                     <div class="flex items-baseline gap-2 flex-wrap">
                                         <span class="text-white font-medium">Robotnic</span>
@@ -228,152 +225,129 @@
             </div>
         </div>
         </div>
-        <p class="mt-3 text-sm text-[#949ba4] max-w-2xl">The interface can be configured one of 3 ways; icon buttons with labels (As show above), icon only buttons, or dropdown menu (default). Each action can be enabled or disabled by server admins.</p>
+        <p class="section-intro demo-note">The interface can be configured one of 3 ways: icon buttons with labels (as shown above), icon only buttons, or dropdown menu (default). Each action can be enabled or disabled by server admins.</p>
     </section>
 
-    <section id="included" class="rounded-2xl border border-white/10 bg-[#2b2d31] shadow-[0_8px_24px_rgba(0,0,0,0.4)] p-6 sm:p-8">
-        <h2 class="text-2xl font-semibold text-white">Included on the free bot</h2>
-        <p class="mt-2 text-[#b5bac1] max-w-2xl">The public bot is free. These are the features other voice bots put behind a paywall. You can also run Robotnic yourself.</p>
-        <div class="mt-5 grid lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] gap-6 items-start">
-            <ul class="rounded-xl border border-white/10 bg-[#313338] shadow-[0_1px_3px_rgba(0,0,0,0.35)] divide-y divide-white/10 overflow-hidden">
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Unlimited creator channels</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Per-action owner controls</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Activity-based names</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Lock and hide for a chosen role</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Ban and allow users or roles</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Profanity filter on renames</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>Audit log</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>SQLite, settings survive restarts</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-                <li class="flex items-center justify-between gap-4 px-4 py-3"><span>No external setup website</span><span class="text-[#23a559] text-sm font-medium shrink-0">Included free</span></li>
-            </ul>
-            <aside class="rounded-xl border border-white/10 bg-[#313338] shadow-[0_1px_3px_rgba(0,0,0,0.35)] p-5">
-                <h3 class="text-white font-semibold">Self-host</h3>
-                <p class="mt-2 text-sm text-[#b5bac1]">Run your own instance with Python or Docker.</p>
-                <p class="mt-4"><a class="quiet-link text-sm" href="self-hosting.html">Read the self-hosting guide</a></p>
-            </aside>
-        </div>
+    <section id="included">
+        <h2 class="section-title">Included on the free bot</h2>
+        <p class="section-intro">The public bot is free. These are the features other voice bots put behind a paywall. You can also run Robotnic yourself.</p>
+        <ul class="included">
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited creator channels</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Per-action owner controls</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Activity-based names</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Lock and hide for a chosen role</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Ban and allow users or roles</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Profanity filter on renames</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Audit log</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>SQLite, settings survive restarts</li>
+            <li><svg class="check" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5 5.5 11 12 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No external setup website</li>
+        </ul>
+        <aside class="self-host">
+            <div>
+                <h3 class="self-host__title">Self-host</h3>
+                <p class="self-host__text">Run your own instance with Python or Docker.</p>
+            </div>
+            <a class="btn btn--quiet" href="self-hosting.html">Read the self-hosting guide</a>
+        </aside>
     </section>
 
-    <section id="stats" class="rounded-2xl border border-white/10 bg-[#2b2d31] shadow-[0_8px_24px_rgba(0,0,0,0.4)] p-6 sm:p-8">
-        <div class="flex items-baseline justify-between gap-3 mb-4">
-            <h2 class="text-2xl font-semibold text-white">Public bot metrics</h2>
-            <span class="text-xs font-semibold uppercase tracking-wide text-[#949ba4]">Graph updated hourly</span>
+    <section id="stats" class="panel">
+        <h2 class="section-title">Public bot metrics <span class="lbl">Graph updated hourly</span></h2>
+        <div class="stats-grid" id="stats-metrics">
+            <button type="button" class="stat-pill" data-metric="guilds" aria-pressed="false">
+                <span class="stat-label">Servers</span>
+                <span class="stat-card__value" data-value>--</span>
+                <span class="stat-meta">24h avg <span data-avg>--</span></span>
+                <span class="stat-meta" data-peak="guilds">All-time peak <span data-peak-value>--</span><span class="stat-date" data-peak-date></span></span>
+            </button>
+            <button type="button" class="stat-pill" data-metric="users" aria-pressed="false">
+                <span class="stat-label">Users</span>
+                <span class="stat-card__value" data-value>--</span>
+                <span class="stat-meta">24h avg <span data-avg>--</span></span>
+                <span class="stat-meta" data-peak="users">All-time peak <span data-peak-value>--</span><span class="stat-date" data-peak-date></span></span>
+            </button>
+            <button type="button" class="stat-pill" data-metric="creators" aria-pressed="false">
+                <span class="stat-label">Creator Channels</span>
+                <span class="stat-card__value" data-value>--</span>
+                <span class="stat-meta">24h avg <span data-avg>--</span></span>
+                <span class="stat-meta" data-peak="creators">All-time peak <span data-peak-value>--</span><span class="stat-date" data-peak-date></span></span>
+            </button>
+            <button type="button" class="stat-pill" data-metric="channels" aria-pressed="false">
+                <span class="stat-label">Temporary Channels</span>
+                <span class="stat-card__value" data-value>--</span>
+                <span class="stat-meta">24h avg <span data-avg>--</span></span>
+                <span class="stat-meta" data-peak="channels">All-time peak <span data-peak-value>--</span><span class="stat-date" data-peak-date></span></span>
+            </button>
+            <button type="button" class="stat-pill" data-metric="connected_users" aria-pressed="false">
+                <span class="stat-label">Connected Users</span>
+                <span class="stat-card__value" data-value>--</span>
+                <span class="stat-meta">24h avg <span data-avg>--</span></span>
+                <span class="stat-meta" data-peak="connected_users">All-time peak <span data-peak-value>--</span><span class="stat-date" data-peak-date></span></span>
+            </button>
         </div>
-        <div class="grid grid-cols-2 lg:grid-cols-5 gap-3" id="stats-metrics">
-            <button type="button" class="stat-pill rounded-xl border border-white/10 bg-[#313338] px-4 py-3 text-left transition hover:border-white/30" data-metric="guilds" aria-pressed="false">
-                <span class="block text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-1">Servers</span>
-                <span class="stat-card__value" data-value>--</span>
-                <span class="block mt-1 text-xs text-[#949ba4]">24h avg <span class="text-[#dbdee1]" data-avg>--</span></span>
-            </button>
-            <button type="button" class="stat-pill rounded-xl border border-white/10 bg-[#313338] px-4 py-3 text-left transition hover:border-white/30" data-metric="users" aria-pressed="false">
-                <span class="block text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-1">Users</span>
-                <span class="stat-card__value" data-value>--</span>
-                <span class="block mt-1 text-xs text-[#949ba4]">24h avg <span class="text-[#dbdee1]" data-avg>--</span></span>
-            </button>
-            <button type="button" class="stat-pill rounded-xl border border-white/10 bg-[#313338] px-4 py-3 text-left transition hover:border-white/30" data-metric="creators" aria-pressed="false">
-                <span class="block text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-1">Creator Channels</span>
-                <span class="stat-card__value" data-value>--</span>
-                <span class="block mt-1 text-xs text-[#949ba4]">24h avg <span class="text-[#dbdee1]" data-avg>--</span></span>
-            </button>
-            <button type="button" class="stat-pill rounded-xl border border-white/10 bg-[#313338] px-4 py-3 text-left transition hover:border-white/30" data-metric="channels" aria-pressed="false">
-                <span class="block text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-1">Temporary Channels</span>
-                <span class="stat-card__value" data-value>--</span>
-                <span class="block mt-1 text-xs text-[#949ba4]">24h avg <span class="text-[#dbdee1]" data-avg>--</span></span>
-            </button>
-            <button type="button" class="stat-pill rounded-xl border border-white/10 bg-[#313338] px-4 py-3 text-left transition hover:border-white/30" data-metric="connected_users" aria-pressed="false">
-                <span class="block text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-1">Connected Users</span>
-                <span class="stat-card__value" data-value>--</span>
-                <span class="block mt-1 text-xs text-[#949ba4]">24h avg <span class="text-[#dbdee1]" data-avg>--</span></span>
-            </button>
-        </div>
-        <div class="mt-4">
-            <h3 class="text-xs font-semibold uppercase tracking-wide text-[#949ba4] mb-2">All-time peak</h3>
-            <div class="grid grid-cols-2 lg:grid-cols-5 gap-3" id="stats-peaks">
-                <div class="rounded-xl border border-white/10 bg-[#313338] px-4 py-2" data-peak="guilds">
-                    <span class="block text-xs text-[#949ba4]">Servers</span>
-                    <span class="block text-lg font-semibold text-white" data-peak-value>--</span>
-                    <span class="block text-xs text-[#949ba4]" data-peak-date></span>
-                </div>
-                <div class="rounded-xl border border-white/10 bg-[#313338] px-4 py-2" data-peak="users">
-                    <span class="block text-xs text-[#949ba4]">Users</span>
-                    <span class="block text-lg font-semibold text-white" data-peak-value>--</span>
-                    <span class="block text-xs text-[#949ba4]" data-peak-date></span>
-                </div>
-                <div class="rounded-xl border border-white/10 bg-[#313338] px-4 py-2" data-peak="creators">
-                    <span class="block text-xs text-[#949ba4]">Creator Channels</span>
-                    <span class="block text-lg font-semibold text-white" data-peak-value>--</span>
-                    <span class="block text-xs text-[#949ba4]" data-peak-date></span>
-                </div>
-                <div class="rounded-xl border border-white/10 bg-[#313338] px-4 py-2" data-peak="channels">
-                    <span class="block text-xs text-[#949ba4]">Temporary Channels</span>
-                    <span class="block text-lg font-semibold text-white" data-peak-value>--</span>
-                    <span class="block text-xs text-[#949ba4]" data-peak-date></span>
-                </div>
-                <div class="rounded-xl border border-white/10 bg-[#313338] px-4 py-2" data-peak="connected_users">
-                    <span class="block text-xs text-[#949ba4]">Connected Users</span>
-                    <span class="block text-lg font-semibold text-white" data-peak-value>--</span>
-                    <span class="block text-xs text-[#949ba4]" data-peak-date></span>
-                </div>
+        <div class="chart-bar">
+            <h3 class="chart-title" id="stats-title">Users over time</h3>
+            <div class="ranges" id="stats-ranges" role="group" aria-label="Time range">
+                <button type="button" class="range-btn" data-days="7" aria-pressed="false">7d</button>
+                <button type="button" class="range-btn" data-days="30" aria-pressed="false">30d</button>
+                <button type="button" class="range-btn" data-days="0" aria-pressed="true">All</button>
             </div>
         </div>
-        <div class="mt-4 flex justify-end gap-2" id="stats-ranges" role="group" aria-label="Time range">
-            <button type="button" class="range-btn rounded-lg border border-white/10 px-3 py-1 text-xs font-semibold text-[#b5bac1]" data-days="7" aria-pressed="false">7d</button>
-            <button type="button" class="range-btn rounded-lg border border-white/10 px-3 py-1 text-xs font-semibold text-[#b5bac1]" data-days="30" aria-pressed="false">30d</button>
-            <button type="button" class="range-btn rounded-lg border border-white/10 px-3 py-1 text-xs font-semibold text-[#b5bac1]" data-days="0" aria-pressed="true">All</button>
-        </div>
-        <div class="relative mt-3 h-72 rounded-xl border border-white/10 bg-[#313338] p-3">
+        <div class="chart">
             <canvas id="stats-chart" aria-label="Bot metrics over time" role="img"></canvas>
-            <p id="stats-error" class="absolute inset-0 hidden items-center justify-center text-sm text-[#949ba4]">Unable to load stats</p>
+            <p id="stats-error" class="absolute inset-0 hidden items-center justify-center">Unable to load stats</p>
         </div>
         <p class="stats__note" id="stats-updated"></p>
     </section>
 
-    <section id="guides" class="rounded-2xl border border-white/10 bg-[#2b2d31] shadow-[0_8px_24px_rgba(0,0,0,0.4)] p-6 sm:p-8">
-        <h2 class="text-2xl font-semibold text-white">Guides</h2>
-        <div class="mt-5 grid md:grid-cols-3 gap-3">
-            <a class="rounded-xl border border-white/10 bg-[#313338] p-5 transition hover:border-white/30" href="join-to-create-discord-bot.html">
-                <span class="block text-white font-semibold">Join to create Discord bot</span>
-                <span class="block mt-2 text-sm text-[#b5bac1]">What join to create means, with example setups.</span>
+    <section id="guides">
+        <h2 class="section-title">Guides</h2>
+        <div class="guides">
+            <a class="guide-card" href="join-to-create-discord-bot.html">
+                <span class="guide-card__title">Join to create Discord bot</span>
+                <span class="guide-card__text">What join to create means, with example setups.</span>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </a>
-            <a class="rounded-xl border border-white/10 bg-[#313338] p-5 transition hover:border-white/30" href="how-to-make-temporary-voice-channels.html">
-                <span class="block text-white font-semibold">How to make temporary voice channels</span>
-                <span class="block mt-2 text-sm text-[#b5bac1]">Set up your first one and fix common problems.</span>
+            <a class="guide-card" href="how-to-make-temporary-voice-channels.html">
+                <span class="guide-card__title">How to make temporary voice channels</span>
+                <span class="guide-card__text">Set up your first one and fix common problems.</span>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </a>
-            <a class="rounded-xl border border-white/10 bg-[#313338] p-5 transition hover:border-white/30" href="free-voicemaster-alternative.html">
-                <span class="block text-white font-semibold">Free VoiceMaster alternative</span>
-                <span class="block mt-2 text-sm text-[#b5bac1]">Compare the two bots and switch over.</span>
+            <a class="guide-card" href="free-voicemaster-alternative.html">
+                <span class="guide-card__title">Free VoiceMaster alternative</span>
+                <span class="guide-card__text">Compare the two bots and switch over.</span>
+                <span class="arrow" aria-hidden="true"><svg viewBox="0 0 18 18"><path d="M3 9h12M10 4l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </a>
         </div>
     </section>
 
-    <section class="rounded-2xl border border-white/10 bg-[#2b2d31] shadow-[0_8px_24px_rgba(0,0,0,0.4)] p-6 sm:p-8">
-            <h2 class="text-2xl font-semibold text-white">Use it, or help build it</h2>
-            <p class="mt-2 text-[#b5bac1]">Invite the public bot, ask for help, tip the developer, or work on the code.</p>
-            <div class="mt-6 flex flex-wrap gap-2">
-                <a class="nav-btn nav-btn--large nav-btn--add" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-add"/></svg>Add the bot</a>
-                <a class="nav-btn nav-btn--large nav-btn--support" href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-support"/></svg>Join the support server</a>
-                <a class="nav-btn nav-btn--large nav-btn--tip" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-tip"/></svg>Tip the developer</a>
-                <a class="nav-btn nav-btn--large nav-btn--star" href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-github"/></svg>Star the repo</a>
-                <a class="nav-btn nav-btn--large nav-btn--contribute" href="https://github.com/jack-schultz/Robotnic/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#icon-contribute"/></svg>Contribute</a>
+    <section class="panel closing">
+        <div>
+            <h2 class="section-title">Use it, or help build it</h2>
+            <p class="section-intro">Invite the public bot, ask for help, tip the developer, or work on the code.</p>
+            <div class="btn-row">
+                <a class="btn" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer">Add the bot</a>
+                <a class="btn btn--quiet" href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Join the support server</a>
+                <a class="btn btn--quiet" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Tip the developer</a>
+                <a class="btn btn--quiet" href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">Star the repo</a>
+                <a class="btn btn--quiet" href="https://github.com/jack-schultz/Robotnic/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute</a>
             </div>
+        </div>
+        <img class="closing__face" src="assets/robotnic-avatar.png" alt="" width="168" height="168" loading="lazy">
     </section>
-    </div>
 </main>
 
-<footer class="bg-[#111214] border-t border-white/10">
-    <div class="max-w-6xl mx-auto px-5 py-8 text-center">
-        <p class="text-white font-bold">Robotnic</p>
-        <div class="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-            <a class="text-[#b5bac1] hover:text-white" href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Donate</a>
-            <a class="text-[#b5bac1] hover:text-white" href="https://jackschultz.dev/contact.html">Contact Developer</a>
-            <a class="text-[#b5bac1] hover:text-white" href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a>
+<footer class="site-footer">
+    <div class="site-footer__inner wrap">
+        <div class="site-footer__links">
+            <a href="getting-started.html">Docs</a>
+            <a href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Donate</a>
+            <a href="https://jackschultz.dev/contact.html">Contact Developer</a>
+            <a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="tos.html">Terms of Service</a>
         </div>
-        <div class="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-            <a class="text-[#b5bac1] hover:text-white" href="getting-started.html">Docs</a>
-            <a class="text-[#b5bac1] hover:text-white" href="privacy.html">Privacy Policy</a>
-            <a class="text-[#b5bac1] hover:text-white" href="tos.html">Terms of Service</a>
-        </div>
-        <p class="mt-4 text-sm text-[#949ba4]">Developed by <a class="quiet-link" href="https://jackschultz.dev/">Jack Schultz</a>. <a class="quiet-link" href="https://jackschultz.dev/projects.html">Other projects</a>.</p>
+        <p class="site-footer__note">Developed by <a href="https://jackschultz.dev/">Jack Schultz</a>. <a href="https://jackschultz.dev/projects.html">Other projects</a>.</p>
     </div>
 </footer>
 

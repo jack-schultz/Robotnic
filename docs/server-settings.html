@@ -16,31 +16,32 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Robotnic: temporary voice channels that clean themselves up.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#1e1f22">
+    <meta name="theme-color" content="#f5f1e8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@6..72,400..700&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
     <link rel="stylesheet" href="scss/main.css">
     <link rel="stylesheet" href="guide.css">
 </head>
 <body class="docs-page">
-<a class="docs-skip" href="#content">Skip to content</a>
+<a class="skip-link" href="#content">Skip to content</a>
 <header class="site-nav">
-    <nav class="site-nav__inner" aria-label="Primary">
-        <a class="site-nav__brand" href="index.html">Robotnic</a>
+    <nav class="site-nav__inner wrap" aria-label="Primary">
+        <a class="site-nav__brand" href="index.html"><img class="site-nav__face" src="assets/robotnic-avatar.png" alt="" width="36" height="36">Robotnic</a>
         <ul class="site-nav__links">
-            <li><a class="active" href="getting-started.html" target="_blank" rel="noopener noreferrer">Docs</a></li>
-            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Discord</a></li>
+            <li><a href="getting-started.html" aria-current="true">Docs</a></li>
+            <li><a href="https://discord.gg/rcAREJyMV5" target="_blank" rel="noopener noreferrer">Support</a></li>
             <li><a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         </ul>
+        <a class="btn btn--small" href="https://discord.com/oauth2/authorize?client_id=853490879753617458" target="_blank" rel="noopener noreferrer">Add the bot</a>
     </nav>
 </header>
 
-<div class="docs-layout">
+<div class="docs-layout wrap">
     <nav class="docs-nav" aria-label="Documentation">
         <div class="docs-nav__groups">
             <div>
-                <p>Using Robotnic</p>
+                <p class="lbl">Using Robotnic</p>
                 <ul>
                     <li><a href="getting-started.html">Getting started</a></li>
                     <li><a href="channel-controls.html">Channel controls</a></li>
@@ -59,7 +60,7 @@
                 </ul>
             </div>
             <div>
-                <p>Guides</p>
+                <p class="lbl">Guides</p>
                 <ul>
                     <li><a href="join-to-create-discord-bot.html">Join to create bot</a></li>
                     <li><a href="how-to-make-temporary-voice-channels.html">Make temporary channels</a></li>
@@ -67,7 +68,7 @@
                 </ul>
             </div>
             <div>
-                <p>Self-hosting</p>
+                <p class="lbl">Self-hosting</p>
                 <ul>
                     <li><a href="self-hosting.html">Installation</a></li>
                     <li><a href="host-configuration.html">Host configuration</a></li>
@@ -76,7 +77,7 @@
         </div>
     </nav>
     <main id="content" tabindex="-1">
-        <article class="docs-article">
+        <article class="docs-article prose">
             <h1 id="server-settings">Server settings</h1>
             <p>You’ll need <strong>Manage Channels</strong> to use <code>/settings</code>. These settings apply to the whole server. To change one creator channel, use <a href="getting-started.html#creator-settings"><code>/setup</code></a>.</p>
             <h2 id="control-panel">Control panel</h2>
@@ -113,14 +114,16 @@
 </div>
 
 <footer class="site-footer">
-    <div class="site-footer__inner">
+    <div class="site-footer__inner wrap">
         <div class="site-footer__links">
-            <a href="index.html">Robotnic</a>
-            <a href="https://ko-fi.com/jackschultzdev/">Donate</a>
+            <a href="getting-started.html">Docs</a>
+            <a href="https://ko-fi.com/jackschultzdev/" target="_blank" rel="noopener noreferrer">Donate</a>
+            <a href="https://jackschultz.dev/contact.html">Contact Developer</a>
+            <a href="https://github.com/jack-schultz/Robotnic" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="privacy.html">Privacy Policy</a>
             <a href="tos.html">Terms of Service</a>
         </div>
-        <p class="site-footer__note">Developed by <a class="quiet-link" href="https://jackschultz.dev/">Jack Schultz</a>.</p>
+        <p class="site-footer__note">Developed by <a href="https://jackschultz.dev/">Jack Schultz</a>. <a href="https://jackschultz.dev/projects.html">Other projects</a>.</p>
     </div>
 </footer>
 </body>
